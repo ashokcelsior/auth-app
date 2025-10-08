@@ -1,0 +1,143 @@
+:root {
+  --bg-gradient: linear-gradient(135deg, #667eea, #764ba2);
+  --card-bg: #fff;
+  --text-color: #333;
+  --button-bg: #667eea;
+  --button-hover: #5a67d8;
+}
+
+.dark-mode {
+  --bg-gradient: linear-gradient(135deg, #141e30, #243b55);
+  --card-bg: #1e293b;
+  --text-color: #e2e8f0;
+  --button-bg: #3b82f6;
+  --button-hover: #2563eb;
+}
+.auth-container {
+  background: url('https://source.unsplash.com/1600x900/?technology,gradient') no-repeat center center/cover;
+}
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg-gradient);
+  font-family: 'Segoe UI', sans-serif;
+  transition: background 0.5s ease;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.theme-toggle button {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  border-radius: 25px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.theme-toggle button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.auth-card {
+  background: var(--card-bg);
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+  color: var(--text-color);
+  transition: background 0.5s, color 0.5s;
+}
+
+.logo {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 10px;
+  animation: logoBounce 1s ease-in-out;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: var(--button-bg);
+  box-shadow: 0 0 6px var(--button-bg);
+  outline: none;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  background: var(--button-bg);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+  background: var(--button-hover);
+}
+
+p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+a {
+  color: var(--button-bg);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes logoBounce {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}

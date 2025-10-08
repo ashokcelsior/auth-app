@@ -1,0 +1,24 @@
+<div class="auth-container" [class.dark-mode]="isDarkMode">
+  <div class="theme-toggle">
+    <button (click)="toggleTheme()">
+      {{ isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode' }}
+    </button>
+  </div>
+
+  <div class="auth-card">
+   <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="Angular Logo" width="100" height="100" />
+
+    <h2>Create Account</h2>
+
+    <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+      <input type="text" formControlName="name" placeholder="Full Name" />
+      <input type="email" formControlName="email" placeholder="Email" />
+      <input type="password" formControlName="password" placeholder="Password" />
+      <button type="submit" [disabled]="registerForm.invalid">Register</button>
+    </form>
+
+    <p>Already have an account?
+      <a routerLink="/login">Login here</a>
+    </p>
+  </div>
+</div>
